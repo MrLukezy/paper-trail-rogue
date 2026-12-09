@@ -2,5 +2,5 @@
 export const BUILD = {
   model: "zwcm-deepseek-v4.1-flash-1017",
   startedAt: 1796819760000,
-  usedMs: 505129,
+  usedMs: 696583,
 };
